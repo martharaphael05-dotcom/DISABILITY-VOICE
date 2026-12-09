@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" role="img" aria-labelledby="title desc">
+  <title id="title">Community voices</title>
+  <desc id="desc">Three people share ideas together, including a wheelchair user.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e1efff" />
+      <stop offset="1" stop-color="#f3faf7" />
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a9e3d2" />
+      <stop offset="1" stop-color="#68c4a9" />
+    </linearGradient>
+    <filter id="soft-shadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#12355a" flood-opacity=".12" />
+    </filter>
+    <style>
+      .speech-bubble,
+      .sound-bubble {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: bubble-drift 5s ease-in-out infinite;
+      }
+
+      .sound-bubble {
+        animation-delay: -2.5s;
+      }
+
+      .wave-bar {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: voice-pulse 1.2s ease-in-out infinite alternate;
+      }
+
+      .wave-two { animation-delay: -0.3s; }
+      .wave-three { animation-delay: -0.6s; }
+      .wave-four { animation-delay: -0.9s; }
+      .wave-five { animation-delay: -0.45s; }
+      .wave-six { animation-delay: -0.75s; }
+
+      .community-figure {
+        transform-box: fill-box;
+        transform-origin: center bottom;
+        animation: figure-sway 4s ease-in-out infinite;
+      }
+
+      .figure-two { animation-delay: -1.3s; }
+      .figure-three { animation-delay: -2.6s; }
+
+      .arm-left,
+      .arm-right {
+        transform-box: view-box;
+        animation-duration: 1.4s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+      }
+
+      .arm-left { animation-name: lift-left; }
+      .arm-right { animation-name: lift-right; }
+
+      .figure-one .arm-left { transform-origin: 138px 251px; }
+      .figure-one .arm-right { transform-origin: 184px 251px; animation-delay: -0.5s; }
+      .figure-two .arm-left { transform-origin: 259px 248px; animation-delay: -0.8s; }
+      .figure-two .arm-right { transform-origin: 318px 248px; animation-delay: -0.2s; }
+      .figure-three .arm-left { transform-origin: 420px 245px; animation-delay: -0.4s; }
+      .figure-three .arm-right { transform-origin: 463px 245px; animation-delay: -1s; }
+
+      @keyframes bubble-drift {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-4px); }
+      }
+
+      @keyframes lift-left {
+        from { transform: rotate(0); }
+        to { transform: rotate(13deg); }
+      }
+
+      @keyframes lift-right {
+        from { transform: rotate(0); }
+        to { transform: rotate(-13deg); }
+      }
+
+      @keyframes figure-sway {
+        0%, 100% { transform: translateY(0) rotate(0); }
+        50% { transform: translateY(-2px) rotate(0.35deg); }
+      }
+
+      @keyframes voice-pulse {
+        from { transform: scaleY(0.65); opacity: 0.75; }
+        to { transform: scaleY(1); opacity: 1; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .speech-bubble,
+        .sound-bubble,
+        .wave-bar,
+        .community-figure,
+        .arm-left,
+        .arm-right {
+          animation: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <rect width="600" height="440" rx="32" fill="url(#sky)" />
+  <circle cx="494" cy="150" r="93" fill="#ffd58b" opacity=".55" />
+  <circle cx="85" cy="178" r="51" fill="#fff" opacity=".38" />
+
+  <g class="speech-bubble" filter="url(#soft-shadow)">
+    <path d="M43 48h224a22 22 0 0 1 22 22v30a22 22 0 0 1-22 22H132l-31 22v-22H65a22 22 0 0 1-22-22V70a22 22 0 0 1 22-22Z" fill="#fff" />
+    <text x="75" y="94" fill="#12355a" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">My voice matters</text>
+  </g>
+  <g class="sound-bubble" filter="url(#soft-shadow)">
+    <path d="M379 61h156a20 20 0 0 1 20 20v33a20 20 0 0 1-20 20h-34l-22 17v-17h-100a20 20 0 0 1-20-20V81a20 20 0 0 1 20-20Z" fill="#087d67" />
+    <path class="wave-bar wave-one" d="M413 96v10" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5" />
+    <path class="wave-bar wave-two" d="M426 89v24" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5" />
+    <path class="wave-bar wave-three" d="M439 82v38" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5" />
+    <path class="wave-bar wave-four" d="M452 91v20" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5" />
+    <path class="wave-bar wave-five" d="M465 87v28" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5" />
+    <path class="wave-bar wave-six" d="M478 94v14" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5" />
+  </g>
+
+  <path d="M0 337c93-34 180-45 278-28 104 18 204 8 322-20v151H0Z" fill="#b7e7d8" />
+  <path d="M109 356c105-31 197-24 292-5 75 15 133 13 199-6v95H96Z" fill="url(#hill)" />
+
+  <ellipse cx="294" cy="378" rx="190" ry="15" fill="#347d6b" opacity=".13" />
+
+  <g aria-hidden="true">
+    <g class="community-figure figure-one">
+    <path d="M131 244c0-12 10-22 22-22h29c12 0 22 10 22 22v70h-73Z" fill="#087d67" />
+    <circle cx="167" cy="197" r="25" fill="#9a6248" />
+    <path d="M143 193c1-18 12-29 26-29 15 0 24 11 25 25-8-6-16-9-26-9-9 0-17 5-25 13Z" fill="#25364b" />
+    <path d="M143 309h26l-7 65h-22Zm30 0h26l10 65h-22Z" fill="#173e67" />
+    <path d="M136 373h28m36 0h24" stroke="#173e67" stroke-linecap="round" stroke-width="9" />
+    <path class="arm-left" d="M138 251 114 286" fill="none" stroke="#9a6248" stroke-linecap="round" stroke-width="12" />
+    <path class="arm-right" d="M184 251 206 278" fill="none" stroke="#9a6248" stroke-linecap="round" stroke-width="12" />
+    </g>
+
+    <g class="community-figure figure-two">
+    <path d="M254 239c0-13 10-23 23-23h34c13 0 23 10 23 23v75h-80Z" fill="#f28a35" />
+    <circle cx="294" cy="190" r="26" fill="#704632" />
+    <path d="M269 188c1-18 12-30 27-30 14 0 24 10 25 25-9-5-17-8-26-8-10 0-18 5-26 13Z" fill="#24334a" />
+    <path d="M266 311h27l-5 63h-23Zm31 0h27l9 63h-23Z" fill="#6437a8" />
+    <path d="M261 373h29m34 0h24" stroke="#6437a8" stroke-linecap="round" stroke-width="9" />
+    <path class="arm-left" d="M259 248 239 280" fill="none" stroke="#704632" stroke-linecap="round" stroke-width="12" />
+    <path class="arm-right" d="M318 248 337 277" fill="none" stroke="#704632" stroke-linecap="round" stroke-width="12" />
+    </g>
+
+    <g class="community-figure figure-three">
+    <circle cx="451" cy="333" r="48" fill="#f6fbf9" stroke="#173e67" stroke-width="8" />
+    <circle cx="451" cy="333" r="7" fill="#173e67" />
+    <path d="M451 285v41m-41 7h34m21 0 30 0m-44-41 25 41m-49-33 42 23m-28 44 14-34" fill="none" stroke="#173e67" stroke-linecap="round" stroke-width="5" opacity=".72" />
+    <path d="M413 253v51h52m-50-8h58l25 36m-80-2h49" fill="none" stroke="#173e67" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" />
+    <path d="M420 238c0-12 9-22 21-22h22c12 0 22 10 22 22v58h-65Z" fill="#1478c9" />
+    <circle cx="450" cy="190" r="25" fill="#bd805b" />
+    <path d="M426 187c1-17 11-27 25-27 13 0 22 10 24 23-8-5-15-8-24-8-9 0-17 4-25 12Z" fill="#26374c" />
+    <path d="M425 282c15 12 33 17 53 16l-7 17c-23 2-43-5-60-20Z" fill="#f28a35" />
+    <path class="arm-left" d="M420 245 400 271" fill="none" stroke="#bd805b" stroke-linecap="round" stroke-width="11" />
+    <path class="arm-right" d="M463 245 483 269" fill="none" stroke="#bd805b" stroke-linecap="round" stroke-width="11" />
+    </g>
+  </g>
+</svg>
